@@ -30,7 +30,7 @@ number_of_guesses=0
 
 echo "Guess the secret number between 1 and 1000:"
 while read -r guess; do
-  ((number_of_guesses++))
+  number_of_guesses=$((number_of_guesses + 1))
 
   if ! [[ $guess =~ ^[0-9]+$ ]]; then
     echo "That is not an integer, guess again:"
