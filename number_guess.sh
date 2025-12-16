@@ -25,7 +25,7 @@ else
   echo "Welcome back, $username! You have played $games_played games, and your best game took $best_game guesses."
 fi
 
-secret_number=$((RANDOM % 1000 + 1))
+secret_number=$((1 + RANDOM % 1000))
 number_of_guesses=0
 
 echo "Guess the secret number between 1 and 1000:"
