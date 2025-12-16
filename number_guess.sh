@@ -1,6 +1,6 @@
 #!/bin/bash
 
-PSQL="psql -X --username=freecodecamp --dbname=number_guess -t --no-align -c"
+PSQL="psql -X --username=freecodecamp --dbname=number_guess -t --no-align -q -c"
 
 echo "Enter your username:"
 read -r username
